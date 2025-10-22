@@ -54,6 +54,7 @@ $string['application/vnd.openxmlformats-officedocument.presentationml.slideshow'
 $string['application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'] = 'Excel 2007 spreadsheet';
 $string['application/vnd.openxmlformats-officedocument.spreadsheetml.template'] = 'Excel 2007 template';
 $string['application/vnd.openxmlformats-officedocument.wordprocessingml.document'] = 'Word 2007 document';
+$string['application/vnd.wordperfect'] = 'Wordperfect document';
 $string['application/x-iwork-keynote-sffkey'] = 'iWork Keynote presentation';
 $string['application/x-iwork-numbers-sffnumbers'] = 'iWork Numbers spreadsheet';
 $string['application/x-iwork-pages-sffpages'] = 'iWork Pages document';

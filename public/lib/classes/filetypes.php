@@ -298,6 +298,8 @@ abstract class core_filetypes {
             'asf' => array('type' => 'video/x-ms-asf', 'icon' => 'video', 'groups' => array('video'), 'string' => 'video'),
             'wma' => array('type' => 'audio/x-ms-wma', 'icon' => 'audio', 'groups' => array('audio'), 'string' => 'audio'),
 
+            'wpd' => array('type' => 'application/vnd.wordperfect', 'icon' => 'document', 'groups' => array('document')),
+
             'xbk' => array('type' => 'application/x-smarttech-notebook', 'icon' => 'archive'),
             'xdp' => array('type' => 'application/vnd.adobe.xdp+xml', 'icon' => 'pdf'),
             'xfd' => array('type' => 'application/vnd.xfdl', 'icon' => 'pdf'),
